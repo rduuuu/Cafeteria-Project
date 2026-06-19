@@ -1,0 +1,10 @@
+#hero {
+    background-color: rgb(211, 189, 129);
+    color: white;
+    padding: 100px;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
